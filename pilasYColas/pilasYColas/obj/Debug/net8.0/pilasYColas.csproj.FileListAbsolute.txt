@@ -1,0 +1,14 @@
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\bin\Debug\net8.0\pilasYColas.exe
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\bin\Debug\net8.0\pilasYColas.deps.json
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\bin\Debug\net8.0\pilasYColas.runtimeconfig.json
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\bin\Debug\net8.0\pilasYColas.dll
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\bin\Debug\net8.0\pilasYColas.pdb
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\obj\Debug\net8.0\pilasYColas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\obj\Debug\net8.0\pilasYColas.AssemblyInfoInputs.cache
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\obj\Debug\net8.0\pilasYColas.AssemblyInfo.cs
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\obj\Debug\net8.0\pilasYColas.csproj.CoreCompileInputs.cache
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\obj\Debug\net8.0\pilasYColas.dll
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\obj\Debug\net8.0\refint\pilasYColas.dll
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\obj\Debug\net8.0\pilasYColas.pdb
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\obj\Debug\net8.0\pilasYColas.genruntimeconfig.cache
+C:\Users\jjcme\Documents\dev\Recursividad\pilasYColas\pilasYColas\obj\Debug\net8.0\ref\pilasYColas.dll
